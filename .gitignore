@@ -1,0 +1,5 @@
+dist/
+*.apk
+*.aab
+*.sha256
+RELEASE_NOTES_*.md
